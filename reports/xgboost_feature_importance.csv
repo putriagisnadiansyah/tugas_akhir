@@ -1,0 +1,14 @@
+feature,importance
+orig_balance_diff,0.5240154
+orig_zero_after,0.26563826
+newbalanceOrig,0.10981225
+amount_to_orig_balance,0.081429236
+amount,0.008841929
+oldbalanceOrg,0.004170423
+dest_balance_diff,0.0020621547
+type_enc,0.0019897344
+amount_to_dest_balance,0.0006757936
+step,0.00045729833
+dest_zero_before,0.00034221032
+oldbalanceDest,0.00028737125
+newbalanceDest,0.00027778823

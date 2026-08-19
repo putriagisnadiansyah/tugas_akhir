@@ -1,1 +1,6 @@
 dataset/dataset.csv
+
+
+dataset/
+__pycache__/
+*.pyc
